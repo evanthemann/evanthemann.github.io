@@ -85,7 +85,7 @@
   <img class="logo" src="/assets/brand/e-mark.svg" alt="Edit with Evan logo">
   <p class="brand">Edits by Evan</p>
   <h1>Your parents' old wedding tape, made into a film.</h1>
-  <p class="sub" id="heroPrice">A gift they won't see coming. <b>$500</b> for gift certificates bought by December 31.</p>
+  <p class="sub" id="heroPrice"><b>$500</b> for gift certificates bought by December 31.</p>
   <div>
     <a href="#start" class="btn btn-dark" id="buyCert" data-topic="Wedding tape gift certificate"><i class="fas fa-gift"></i>&nbsp; Get a gift certificate</a>
     <a href="#start" class="btn btn-line" data-topic="Just a question">Ask a question</a>
@@ -248,7 +248,7 @@
 
   // After the launch window, show the regular price so the page never goes stale.
   if (new Date() >= LAUNCH_ENDS) {
-    document.getElementById('heroPrice').innerHTML = 'A gift they won\'t see coming. Gift certificates available.';
+    document.getElementById('heroPrice').innerHTML = 'Gift certificates available.';
     document.getElementById('priceLine').innerHTML = '<b>$650</b>, gift certificate or for your own family.';
   }
 
