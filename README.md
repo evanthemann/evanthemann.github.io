@@ -17,7 +17,9 @@ A static HTML/CSS/JS site with no build step, served via **GitHub Pages** from t
 |------|------------|
 | `index.html` | Homepage — hero, About Me, link tiles |
 | `videos/` | Video reels (includes `sasvideos/` and `movieamonth/`) |
-| `digitize/` | Media digitization page (hobby film lab — develop/scan Super 8, 35mm, tapes) |
+| `digitize/` | Redirect to `/edits-by-evan/` (digitizing page retired 2026-12-12; old content in git history) |
+| `edits-by-evan/` | **Edits by Evan** — wedding tape gift film offer + general editing ($50 call); `v1.html` = archived original page (noindex) |
+| `assets/brand/` | Edit with Evan brand kit: e logo SVGs, colors, Sniglet font |
 | `home-videos/` | **Home Video Cloud** — private hosting for home video, with lead form |
 | `contact/` | Contact / service-request form (Web3Forms) |
 | `therapup/` | The Rap Up |
@@ -60,6 +62,4 @@ A static HTML/CSS/JS site with no build step, served via **GitHub Pages** from t
       - *Key differentiator:* specializes in **open-source tooling** — not locked into the
         cost-prohibitive Adobe suite — while still having Adobe experience to draw on. Lead with
         this in the copy.
-- [ ] Delete the unpublished "Back Up Media" draft (`digitize/index2.html`) — superseded by
-      `/home-videos/`, which covers the same private-hosting idea as a proper service page.
 - [ ] Improve how the YouTube channel is showcased
