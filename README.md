@@ -18,7 +18,7 @@ A static HTML/CSS/JS site with no build step, served via **GitHub Pages** from t
 | `index.html` | Homepage — hero, About Me, link tiles |
 | `videos/` | Video reels (includes `sasvideos/` and `movieamonth/`) |
 | `digitize/` | Redirect to `/edits-by-evan/` (digitizing page retired 2026-12-12; old content in git history) |
-| `edits-by-evan/` | **Edits by Evan** — wedding tape gift film offer + general editing ($50 call); `v1.html` = archived original page (noindex) |
+| `edits-by-evan/` | **Edits by Evan** — wedding tape gift film offer + general editing ($50 call); `video-editing/` = general editing page (the original page, rebranded 2026-12-12; `v1.html` redirects there) |
 | `assets/brand/` | Edit with Evan brand kit: e logo SVGs, colors, Sniglet font |
 | `home-videos/` | **Home Video Cloud** — private hosting for home video, with lead form |
 | `contact/` | Contact / service-request form (Web3Forms) |
